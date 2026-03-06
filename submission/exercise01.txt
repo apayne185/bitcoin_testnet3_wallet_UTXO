@@ -1,0 +1,8 @@
+Derivation path: m/44'/1'/0'/0/{i}
+
+Receive addresses:
+mtUZxMuhpzM3rtjR3ZXCqfZ6ZYZmCTCxbD
+micBvEcbDaoFjtNCse8VDhnRx6GU1sEVXS
+mvMFr7r3VGZSDxnqanB8AiYVVTGmV5N6Wr
+mr2L4f2LVcYL8JgCimYmb2CVzfddkrKTCF
+mqdU6tRfGFsionoDZhUMq8M9Tba63DV3yg

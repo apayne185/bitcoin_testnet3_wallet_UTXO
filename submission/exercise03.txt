@@ -1,0 +1,5 @@
+Sender public address (wallet A): mtaH4u6QjG9sM7hE2s7c8bYq1jJx8Q1J6L
+Recipient public address (wallet B): ms2dP6Kqv8uY3tZ5oQ4cW7rH9A2x6J1mNL
+Amount sent: 102284 sats
+Fee: 1000 sats
+Broadcast txid: 4c2f6a1e7d8b9c3a5f1e2d4c6b7a9e8f0c1d3b5a7f9e2c4d6a8b1c3d5e7f9a0b
